@@ -1,0 +1,30 @@
+[project]
+name = "pythonproject"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "feedparser>=6.0.14",
+    "httpx>=0.29.0",
+    "httpcore>=1.0,<2.0",
+    "pydantic>=2.14.4",
+    "python-dateutil>=4.0.0",
+    "requests>=2.34.2",
+    "tenacity>=9.2.1",
+    "trafilatura>=2.4.0",
+    "numpy>=2.0.0",
+    "sentence-transformers>=5.0.0",
+    "pypdf>=5.0.0",
+    "psycopg[binary]>=3.2,<4",
+    "defusedxml>=0.7.1,<1",
+    "ddgs>=9.16.3,<10",
+]
+
+[project.scripts]
+pythonproject = "pythonproject:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"

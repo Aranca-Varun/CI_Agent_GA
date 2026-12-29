@@ -1,0 +1,1638 @@
+{
+  "competitors": [
+    {
+      "company_id": "Frost & Sullivan",
+      "name": "Frost & Sullivan",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.frost.com/sitemap_index.xml"], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "direct",
+      "employee_band_min": 2500,
+      "employee_band_max": 5000,
+      "headquarters": "San Antonio, Texas, USA",
+      "main_website": "https://www.frost.com/",
+      "updates_website": "https://www.frost.com/media/press-releases/",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Frost and Sullivan",
+        "Frost & Sullivan Inc.",
+        "Frost & Sullivan LLC"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Benori",
+      "name": "Benori",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://benori.com/sitemap.xml"], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "direct",
+      "employee_band_min": 51,
+      "employee_band_max": 200,
+      "headquarters": "Gurugram, Haryana, India",
+      "main_website": "https://www.benori.com/",
+      "updates_website": null,
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Benori Ltd.",
+        "Benori Consulting"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "6Wresearch",
+      "name": "6Wresearch",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.6wresearch.com/sitemap.xml"], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "direct",
+      "employee_band_min": 100,
+      "employee_band_max": 200,
+      "headquarters": "New Delhi, India",
+      "main_website": "https://www.6wresearch.com/",
+      "updates_website": ["https://www.6wresearch.com/news","https://www.6wresearch.com/pressreleases"],
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "6Wresearch Pvt. Ltd.",
+        "6Wresearch India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "IMARC Group",
+      "name": "IMARC Group",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.imarcgroup.com/sitemap.xml"], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "direct",
+      "employee_band_min": 400,
+      "employee_band_max": 650,
+      "headquarters": "Noida, India",
+      "main_website": "https://www.imarcgroup.com/",
+      "updates_website": null,
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "IMARC Solutions Pvt. Ltd.",
+        "IMARC India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "1Lattice",
+      "name": "1Lattice",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.1lattice.com/sitemap.xml"], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "direct",
+      "employee_band_min": 100,
+      "employee_band_max": 200,
+      "headquarters": "Gurugram, Haryana, India",
+      "main_website": "https://www.1lattice.com/",
+      "updates_website": null,
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "1Lattice Solutions Pvt. Ltd.",
+        "1Lattice India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Praxis Global Alliance",
+      "name": "Praxis Global Alliance",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": [], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "direct",
+      "employee_band_min": 51,
+      "employee_band_max": 200,
+      "headquarters": "Mumbai, Maharashtra, India",
+      "main_website": "https://www.praxisga.com/",
+      "updates_website": "https://www.praxisga.com/press-releases",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Praxis Solutions Pvt. Ltd.",
+        "Praxis India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Redseer Strategy Consultants",
+      "name": "Redseer Strategy Consultants",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": [], "feed_sources": [{"url": "https://redseer.com/feed/", "content_group": "blogs", "enabled": true, "needs_review": true}], "sitemap_sources": [{"url": "https://redseer.com/digests-sitemap.xml", "content_group": "insights", "processing_mode": "article_discovery_prefilter", "enabled": true, "needs_review": true}, {"url": "https://redseer.com/blogs-sitemap.xml", "content_group": "blogs", "processing_mode": "article_discovery_prefilter", "enabled": true, "needs_review": true}, {"url": "https://redseer.com/media-sitemap.xml", "content_group": "media_coverage", "processing_mode": "article_discovery", "enabled": true, "needs_review": true}, {"url": "https://redseer.com/reports-sitemap.xml", "content_group": "reports", "processing_mode": "article_discovery_prefilter", "enabled": true, "needs_review": true}, {"url": "https://redseer.com/casestudies-sitemap.xml", "content_group": "case_studies", "processing_mode": "article_discovery_prefilter", "enabled": true, "needs_review": true}], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "direct",
+      "employee_band_min": 300,
+      "employee_band_max": 600,
+      "headquarters": "Bangalore, Karnataka, India",
+      "main_website": "https://www.redseer.com/",
+      "updates_website": "https://redseer.com/redseer-pr-and-media/press-releases/",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Redseer Solutions Pvt. Ltd.",
+        "Redseer India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "The Knowledge Company",
+      "name": "The Knowledge Company",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://tkc.in/post-sitemap.xml"], "feed_sources": [{"url": "https://tkc.in/feed/", "content_group": "blogs", "enabled": true, "needs_review": true}], "sitemap_sources": [{"url": "https://tkc.in/post-sitemap.xml", "content_group": "blogs", "processing_mode": "article_discovery_prefilter", "enabled": true, "needs_review": true}], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "direct",
+      "employee_band_min": 51,
+      "employee_band_max": 250,
+      "headquarters": "Gurugram, Haryana, India",
+      "main_website": "https://tkc.in/",
+      "updates_website": "https://tkc.in/perspective/",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Technopak Solutions Pvt. Ltd.",
+        "Technopak India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Avalon Consulting",
+      "name": "Avalon Consulting",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.consultavalon.com/sitemap_index.xml"], "feed_sources": [{"url": "https://www.consultavalon.com/feed/", "content_group": "blogs", "enabled": true, "needs_review": true}], "sitemap_sources": [{"url": "https://www.consultavalon.com/post-sitemap.xml", "content_group": "blogs", "processing_mode": "article_discovery_prefilter", "enabled": true, "needs_review": true}], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "direct",
+      "employee_band_min": 151,
+      "employee_band_max": 250,
+      "headquarters": "Mumbai, Maharashtra, India",
+      "main_website": "https://www.consultavalon.com/",
+      "updates_website": "https://www.consultavalon.com/category/insights/",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Avalon Global Research Pvt. Ltd.",
+        "Avalon Solutions Pvt. Ltd.",
+        "Avalon India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Zinnov",
+      "name": "Zinnov",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": [], "feed_sources": [{"url": "https://zinnov.com/en-in/feed/", "content_group": "blogs", "enabled": true, "needs_review": true}], "sitemap_sources": [{"url": "https://zinnov.com/post-sitemap.xml", "content_group": "blogs", "processing_mode": "article_discovery_prefilter", "enabled": true, "needs_review": true}, {"url": "https://zinnov.com/post-sitemap2.xml", "content_group": "blogs", "processing_mode": "article_discovery_prefilter", "enabled": true, "needs_review": true}, {"url": "https://zinnov.com/post-sitemap3.xml", "content_group": "blogs", "processing_mode": "article_discovery_prefilter", "enabled": true, "needs_review": true}], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "Adjacent",
+      "employee_band_min": 350,
+      "employee_band_max": 600,
+      "headquarters": "The Woodlands, Texas, USA",
+      "main_website": "https://zinnov.com/en-in/",
+      "updates_website": null,
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Zinnov Solutions Pvt. Ltd.",
+        "Zinnov India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Cedar Management Consulting",
+      "name": "Cedar Management Consulting",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": [], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "Adjacent",
+      "employee_band_min": 51,
+      "employee_band_max": 200,
+      "headquarters": "New York, NY, USA",
+      "main_website": "https://cedar-consulting.com/",
+      "updates_website": "https://cedar-consulting.com/insights/media-center-cedar-in-news.html?search=&page_clicked=1&filter_name=all",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Cedar Management Consulting",
+        "Cedar India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "EvalueServe",
+      "name": "Evalueserve",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.evalueserve.com/sitemap_index.xml"], "feed_sources": [{"url": "https://www.evalueserve.com/feed/", "content_group": "blogs", "enabled": true, "needs_review": true}], "sitemap_sources": [{"url": "https://www.evalueserve.com/news-sitemap.xml", "content_group": "news", "processing_mode": "article_discovery", "enabled": true, "needs_review": true}, {"url": "https://www.evalueserve.com/media-coverage-sitemap.xml", "content_group": "media_coverage", "processing_mode": "article_discovery", "enabled": true, "needs_review": true}, {"url": "https://www.evalueserve.com/blog-sitemap.xml", "content_group": "blogs", "processing_mode": "article_discovery_prefilter", "enabled": true, "needs_review": true}, {"url": "https://www.evalueserve.com/leadership-sitemap.xml", "content_group": "leadership", "processing_mode": "profile_change_monitoring", "enabled": true, "needs_review": true}], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "direct",
+      "employee_band_min": 5000,
+      "employee_band_max": 6001,
+      "headquarters": "Zug, Switzerland",
+      "main_website": "https://www.evalueserve.com/",
+      "updates_website": "https://www.evalueserve.com/news/",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Evalueserve Solutions Pvt. Ltd.",
+        "Evalueserve India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Ken Research",
+      "name": "Ken Research",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.kenresearch.com/sitemap.xml"], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "direct",
+      "employee_band_min": 51,
+      "employee_band_max": 200,
+      "headquarters": "Bangalore, Karnataka, India",
+      "main_website": "https://www.kenresearch.com/",
+      "updates_website": null,
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Ken Research Pvt. Ltd.",
+        "Ken Research India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Tecnova Research",
+      "name": "Tecnova Research",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": [], "feed_sources": [], "sitemap_sources": [{"url": "https://www.tecnovaglobal.com/sitemap.xml", "content_group": "news", "processing_mode": "article_discovery", "enabled": true, "needs_review": true}], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "direct",
+      "employee_band_min": 150,
+      "employee_band_max": 300,
+      "headquarters": "Gurugram, Haryana, India",
+      "main_website": "https://www.tecnovaresearch.com/",
+      "updates_website": "https://technovaresearch.com/category/news/",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Tecnova Research Pvt. Ltd.",
+        "Tecnova Research India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Universal Consulting",
+      "name": "Universal Consulting",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": [], "feed_sources": [{"url": "https://universalconsulting.com/feed/", "content_group": "blogs", "enabled": true, "needs_review": true}], "sitemap_sources": [{"url": "https://universalconsulting.com/post-sitemap.xml", "content_group": "blogs", "processing_mode": "article_discovery_prefilter", "enabled": true, "needs_review": true}], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "adjacent",
+      "employee_band_min": 51,
+      "employee_band_max": 200,
+      "headquarters": "Mumbai, Maharashtra, India",
+      "main_website": "https://www.universalconsulting.com/",
+      "updates_website": "https://universalconsulting.com/press/",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Universal Consulting Pvt. Ltd.",
+        "Universal Consulting India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "ZS Associates",
+      "name": "ZS Associates",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.zs.com/sitemap-en.xml"], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "adjacent",
+      "employee_band_min": 20000,
+      "employee_band_max": 25000,
+      "headquarters": "Evanston, Illinois, USA",
+      "main_website": "https://www.zsassociates.com/",
+      "updates_website": "https://www.zs.com/about/newsroom",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "ZS Associates",
+        "ZS India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "EY-Parthenon",
+      "name": "EY-Parthenon",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.ey.com/en_gl/sitemap.xml", "https://www.ey.com/en_in/sitemap.xml"], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "adjacent",
+      "employee_band_min": 20000,
+      "employee_band_max": 30000,
+      "headquarters": "Boston, Massachusetts, USA",
+      "main_website": "https://www.ey.com/en_gl/services/strategy/parthenon",
+      "updates_website": "https://www.ey.com/en_gl/newsroom",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "IMARC Solutions Pvt. Ltd.",
+        "IMARC India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "KPMG Strategy",
+      "name": "KPMG Strategy",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://kpmg.com/sitemap-index.xml"], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "adjacent",
+      "employee_band_min": 25000,
+      "employee_band_max": 30000,
+      "headquarters": "London, UK",
+      "main_website": "https://www.kpmg.com/strategy",
+      "updates_website": ["https://kpmg.com/xx/en/media.html","https://kpmg.com/xx/en/media/press-releases.html"],
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "KPMG Strategy Consulting",
+        "KPMG Strategy India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Strategy&",
+      "name": "Strategy& (Pwc)",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": [], "feed_sources": [], "sitemap_sources": [{"url": "https://www.pwc.com/sitemap.xml", "content_group": "other", "processing_mode": "article_discovery_prefilter", "enabled": true, "needs_review": true}], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "adjacent",
+      "employee_band_min": 4000,
+      "employee_band_max": 6000,
+      "headquarters": "New York, NY, USA",
+      "main_website": "https://www.strategyand.pwc.com/",
+      "updates_website": "https://www.pwc.in/press-releases.html",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Strategy&",
+        "Strategy& (Pwc)",
+        "Strategy& India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "MarketsandMarkets",
+      "name": "MarketsandMarkets",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.marketsandmarkets.com/sitemap.xml"], "feed_sources": [], "sitemap_sources": [{"url": "https://www.marketsandmarkets.com/as-press-releases.xml", "content_group": "press_releases", "processing_mode": "article_discovery", "enabled": true, "needs_review": true}, {"url": "https://www.marketsandmarkets.com/industry-news.xml", "content_group": "news", "processing_mode": "article_discovery", "enabled": true, "needs_review": true}, {"url": "https://www.marketsandmarkets.com/as-research-insight.xml", "content_group": "insights", "processing_mode": "article_discovery_prefilter", "enabled": true, "needs_review": true}], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "direct",
+      "employee_band_min": 1500,
+      "employee_band_max": 2500,
+      "headquarters": "Pune, Maharashtra, India",
+      "main_website": "https://www.marketsandmarkets.com/",
+      "updates_website": "https://www.marketsandmarkets.com/press-release-2.html",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "MarketsandMarkets Pvt. Ltd.",
+        "MarketsandMarkets India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "SG Analytics",
+      "name": "SG Analytics",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.sganalytics.com/sitemap.xml"], "feed_sources": [{"url": "https://www.sganalytics.com/feed/", "content_group": "blogs", "enabled": true, "needs_review": true}], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "direct",
+      "employee_band_min": 1500,
+      "employee_band_max": 3500,
+      "headquarters": "Pune, Maharashtra, India",
+      "main_website": "https://www.sganalytics.com/",
+      "updates_website": "https://www.sganalytics.com/press-releases/",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "SG Analytics Pvt. Ltd.",
+        "SG Analytics India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Infiniti Research",
+      "name": "Infiniti Research",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.infinitiresearch.com/sitemap.xml"], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "adjacent",
+      "employee_band_min": 500,
+      "employee_band_max": 1000,
+      "headquarters": "London, UK",
+      "main_website": "https://www.infinitiresearch.com/",
+      "updates_website": null,
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Infiniti Research Pvt. Ltd.",
+        "Infiniti Research India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "The Smart Cube",
+      "name": "The Smart Cube",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.thesmartcube.com/sitemap.xml"], "feed_sources": [{"url": "https://www.thesmartcube.com/feed", "content_group": "blogs", "enabled": true, "needs_review": true}], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "adjacent",
+      "employee_band_min": 500,
+      "employee_band_max": 1000,
+      "headquarters": "London, UK",
+      "main_website": "https://www.thesmartcube.com/",
+      "updates_website": "https://www.thesmartcube.com/about-us/media-centre/",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "The Smart Cube",
+        "The Smart Cube Pvt. Ltd.",
+        "The Smart Cube India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Beroe Inc.",
+      "name": "Beroe Inc.",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.beroeinc.com/sitemap_index.xml"], "feed_sources": [], "sitemap_sources": [{"url": "https://www.beroeinc.com/news-sitemap.xml", "content_group": "news", "processing_mode": "article_discovery", "enabled": true, "needs_review": true}, {"url": "https://www.beroeinc.com/in_the_press-sitemap.xml", "content_group": "media_coverage", "processing_mode": "article_discovery", "enabled": true, "needs_review": true}, {"url": "https://www.beroeinc.com/insights-sitemap.xml", "content_group": "insights", "processing_mode": "article_discovery_prefilter", "enabled": true, "needs_review": true}], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "adjacent",
+      "employee_band_min": 1000,
+      "employee_band_max": 1500,
+      "headquarters": "Raleigh, North Carolina, USA",
+      "main_website": "https://www.beroe.com/",
+      "updates_website": ["https://www.beroeinc.com/resource-centre/?filter=news","https://www.beroeinc.com/resource-centre/?filter=in_the_press"],
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Beroe Inc.",
+        "Beroe Pvt. Ltd.",
+        "Beroe India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Simon-Kucher & Partners",
+      "name": "Simon-Kucher & Partners",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.simon-kucher.com/sitemap.xml"], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "adjacent",
+      "employee_band_min": 2000,
+      "employee_band_max": 3000,
+      "headquarters": "Bonn, Germany",
+      "main_website": "https://www.simon-kucher.com/",
+      "updates_website": "https://www.simon-kucher.com/index%2Ephp/en/who-we-are/newsroom?field_press_release_type_value=All&field_industries_target_id=All&sort_bef_combine=field_published_date_value_DESC",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Simon-Kucher & Partners",
+        "Simon-Kucher & Partners Pvt. Ltd.",
+        "Simon-Kucher & Partners India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Kearney",
+      "name": "Kearney",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.kearney.com/sitemap.xml"], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "adjacent",
+      "employee_band_min": 5000,
+      "employee_band_max": 6000,
+      "headquarters": "Chicago, IL, USA",
+      "main_website": "https://www.kearney.com/",
+      "updates_website": "https://www.kearney.com/about/media-center/press-releases",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Kearney",
+        "Kearney Pvt. Ltd.",
+        "Kearney India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "L.E.K. Consulting",
+      "name": "L.E.K. Consulting",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": [], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "adjacent",
+      "employee_band_min": 2000,
+      "employee_band_max": 3000,
+      "headquarters": "Boston, MA, USA",
+      "main_website": "https://www.lekconsulting.com/",
+      "updates_website": "https://www.lek.com/press",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "L.E.K. Consulting",
+        "L.E.K. Consulting Pvt. Ltd.",
+        "L.E.K. Consulting India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Deloitte Consulting",
+      "name": "Deloitte Consulting",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.deloitte.com/sitemap_index.xml"], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "adjacent",
+      "employee_band_min": 450000,
+      "employee_band_max": 500000,
+      "headquarters": "London, UK",
+      "main_website": "https://www.deloitte.com/",
+      "updates_website": "https://www.deloitte.com/in/en/about/press-room.html?icid=top_press-room",
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Deloiite Consulting",
+        "Deloiite Consulting Pvt. Ltd.",
+        "Deloiite Consulting India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    },
+    {
+      "company_id": "Bain & Company",
+      "name": "Bain & Company",
+      "discovery_config": {"robots_url": null, "sitemap_index_urls": ["https://www.bain.com/en/sitemap.xml"], "feed_sources": [], "sitemap_sources": [], "discover_sitemaps_from_robots": true, "follow_nested_sitemaps": true, "respect_robots_txt": true},
+      "region": "Global",
+      "competitor_bucket": "adjacent",
+      "employee_band_min": 20000,
+      "employee_band_max": 30000,
+      "headquarters": "Boston, MA, USA",
+      "main_website": "https://www.bain.com/",
+      "updates_website": ["https://www.bain.com/about/media-center/press-releases/","https://www.bain.com/about/media-center/bain-in-the-news/"],
+      "rss_feeds": [],
+      "api_sources": [],
+      "offerings": [
+        {
+          "segment": "Growth Strategy Consulting",
+          "capabilities": [
+            "Market Research & Analysis",
+            "Competitive Intelligence",
+            "Business Model Innovation",
+            "Strategic Planning & Execution"
+          ]
+        },
+        {
+          "segment": "Technology & Innovation Consulting",
+          "capabilities": [
+            "Emerging Technology Assessment",
+            "Innovation Strategy Development",
+            "Product Development & Commercialization",
+            "Technology Roadmapping"
+          ]
+        },
+        {
+          "segment": "Customer Experience & Engagement Consulting",
+          "capabilities": [
+            "Customer Journey Mapping",
+            "Customer Insights & Analytics",
+            "Experience Design & Optimization",
+            "Loyalty Program Development"
+          ]
+        }
+      ],
+      "relevant_segments": [
+        "Growth Strategy Consulting",
+        "Technology & Innovation Consulting",
+        "Customer Experience & Engagement Consulting"
+      ],
+      "known_aliases": [
+        "Bain & Company",
+        "Bain & Company India"
+      ],
+      "enabled": true,
+      "source_priority": 100,
+      "last_verified": null,
+      "notes": "Replace this placeholder record with a verified competitor."
+    }
+  ]}
+
+

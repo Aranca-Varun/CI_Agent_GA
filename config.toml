@@ -1,0 +1,75 @@
+[app]
+environment = "testing"
+
+[paths]
+sqlite_database = "./data/competitive_intelligence.db"
+seed_data_directory = "./Seed Aranca Data"
+competitor_registry = "./seed_data/competitors.json"
+log_directory = "./logs"
+
+[database]
+backend = "postgresql"
+postgres_dsn_env = "COMPETITOR_INTEL_POSTGRES_DSN"
+postgres_admin_dsn_env = "COMPETITOR_INTEL_POSTGRES_ADMIN_DSN"
+
+[fetch]
+request_timeout_seconds = 15
+read_timeout_seconds = 30
+max_response_bytes = 5242880
+max_pdf_pages = 100
+pdf_extraction_timeout_seconds = 20
+max_extracted_text_characters = 500000
+max_candidates_per_company = 100
+max_redirects = 5
+requests_per_minute_per_domain = 10
+retry_attempts = 3
+retry_backoff_seconds = 2.0
+concurrent_requests = 1
+max_article_fetches_per_run = 30
+max_article_fetches_per_company = 10
+
+[discovery]
+max_sitemap_depth = 3
+max_sitemap_documents = 50
+max_sitemap_urls = 5000
+historical_backfill_days = 90
+
+[providers]
+enable_google_news_rss = true
+enable_ddgs_news = true
+enable_ddgs_text = true
+ddgs_region = "us-en"
+ddgs_safesearch = "moderate"
+ddgs_timelimit = "m"
+ddgs_max_results = 20
+ddgs_timeout_seconds = 10
+provider_concurrency = 3
+
+[security]
+require_https = true
+block_private_ips = true
+allow_redirects = true
+verify_tls = true
+respect_robots_txt = true
+
+[thresholds]
+relevance_discard = 0.25
+relevance_keep = 0.75
+relevance_review = 0.55
+duplicate_confirm = 0.92
+duplicate_review = 0.82
+moderate_impact_review = 6
+critical_impact = 9
+
+[vector]
+backend = "database_blob"
+model_name = "sentence-transformers/all-MiniLM-L6-v2"
+dimensions = 384
+normalize_embeddings = true
+batch_size = 32
+
+[logging]
+level = "INFO"
+json_output = true
+rotation_megabytes = 10
+retention_files = 14
